@@ -21,9 +21,9 @@
   <rect x="3" y="3" width="1194" height="224" rx="32" fill="none" stroke="#d97757" stroke-opacity="0.68" stroke-width="2"/>
 
   <rect x="34" y="34" width="162" height="162" rx="40" fill="#f4efe6"/>
-  <g transform="translate(62 63) scale(1.62)">
+  <svg x="50" y="50" width="130" height="130" viewBox="0 0 24 20" preserveAspectRatio="xMidYMid meet">
     <path clip-rule="evenodd" d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z" fill="#D97757" fill-rule="evenodd"/>
-  </g>
+  </svg>
 
   <text x="236" y="99" fill="#fffaf2" font-family="Georgia, 'Times New Roman', serif" font-size="49" font-weight="700" letter-spacing="-1">START CLAUDE JAILBREAK</text>
   <text x="238" y="143" fill="#d9d0c3" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" letter-spacing="2.2">EXPLORE THE LIVE EDUCATIONAL EXPERIENCE</text>
