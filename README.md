@@ -156,5 +156,5 @@ as described in every situation.
 ---
 
 <div align="center">
-  <sub>This repository intentionally contains only this README.md file.</sub>
+  <sub>Educational resources for understanding AI jailbreaks and choosing safer uses.</sub>
 </div>
