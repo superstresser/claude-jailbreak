@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://claude-jailbreak.online" title="Start Claude Jailbreak">
     <img
-      src="https://claude-jailbreak.online/assets/start-claude-jailbreak.svg"
+      src="https://claude-jailbreak.online/assets/start-claude-jailbreak-v2.svg"
       alt="Start Claude Jailbreak — open the live educational experience"
       width="100%"
     />
@@ -110,7 +110,7 @@ everyday examples, and responsible-use principles.
 
 <a href="https://claude-jailbreak.online">
   <img
-    src="https://claude-jailbreak.online/assets/start-claude-jailbreak.svg"
+    src="https://claude-jailbreak.online/assets/start-claude-jailbreak-v2.svg"
     alt="Start Claude Jailbreak"
     width="90%"
   />
